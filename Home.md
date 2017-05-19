@@ -29,6 +29,8 @@ Tesseract 	Leptonica 	Ubuntu
 * 3.02 	1.69 	Ubuntu 12.04
 * 3.01 	1.67 	
 
+"Ensure that the development headers for Leptonica are installed before compiling Tesseract. Note that if building Leptonica from source, you may need to ensure that /usr/local/lib is in your library path. This is a standard Linux bug, and the information at Stackoverflow is very helpful."
+
 ### from "tesseract -h":
 
 Page segmentation modes:
