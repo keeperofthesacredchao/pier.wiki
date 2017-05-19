@@ -17,33 +17,6 @@ running pier without arguments starts a pier edit session. shell commands have s
 
 ## notes
 
-### from https://github.com/tesseract-ocr/tesseract/wiki/ :
-
-"Disabling the dictionaries Tesseract uses should increase recognition if most of your text isn't dictionary words. They can be disabled by setting the both of the configuration variables load_system_dawg and load_freq_dawg to false."
-
-Tesseract 	Leptonica 	Ubuntu
-* 4.00 	1.74.0 	Must build from source
-* 3.05 	1.74.0 	Must build from source
-* 3.04 	1.71 	Ubuntu 16.04
-* 3.03 	1.70 	Ubuntu 14.04
-* 3.02 	1.69 	Ubuntu 12.04
-* 3.01 	1.67 	
-
-"Ensure that the development headers for Leptonica are installed before compiling Tesseract. Note that if building Leptonica from source, you may need to ensure that /usr/local/lib is in your library path. This is a standard Linux bug, and the information at [Stackoverflow](http://stackoverflow.com/questions/4743233/is-usr-local-lib-searched-for-shared-libraries) is very helpful."
-
-"The neural network engine is selected by specifying OEM_LSTM_ONLY as the OcrEngineMode to TessBaseAPI::Init. (It will probably be made the default by release of 4.00.) From an API perspective, that is all that is required to use it. To recognize text from an image of a single text line, use SetPageSegMode(PSM_RAW_LINE). This can be used from the command-line with -psm 13
-
-The neural network engine has not yet been integrated to enable the multi- language mode that worked with Tesseract 3.04, but this will be improved in a future release. Vertical text is also not yet supported, so support for Japanese and Traditional Chinese for example are limited to horizontally rendered text."
-
-"The Tesseract 4.00 neural network subsystem is heavily compute-intensive, using the order of ten times the CPU resources of the base Tesseract, but the impact is mitigated, if your platform supports it as follows:
-
-* Open MP allows use of four cores in parallel if your machine has them.
-* Intel/AMD processors that support SSE and/or AVX benefit from SIMD parallelization of the core matrix multiplications.
-
-[UNLV Testing of Tesseract](https://github.com/tesseract-ocr/tesseract/wiki/UNLV-Testing-of-Tesseract)
-
-[OpenCL](https://github.com/tesseract-ocr/tesseract/issues/837)
-
 ### from "tesseract -h":
 
 Page segmentation modes:
@@ -73,3 +46,30 @@ OCR Engine modes ( 4.00.00alpha ):
 *  1    Neural nets LSTM only.
 *  2    Tesseract + LSTM.
 *  3    Default, based on what is available.
+
+### from https://github.com/tesseract-ocr/tesseract/wiki/ :
+
+"Disabling the dictionaries Tesseract uses should increase recognition if most of your text isn't dictionary words. They can be disabled by setting the both of the configuration variables load_system_dawg and load_freq_dawg to false."
+
+Tesseract 	Leptonica 	Ubuntu
+* 4.00 	1.74.0 	Must build from source
+* 3.05 	1.74.0 	Must build from source
+* 3.04 	1.71 	Ubuntu 16.04
+* 3.03 	1.70 	Ubuntu 14.04
+* 3.02 	1.69 	Ubuntu 12.04
+* 3.01 	1.67 	
+
+"Ensure that the development headers for Leptonica are installed before compiling Tesseract. Note that if building Leptonica from source, you may need to ensure that /usr/local/lib is in your library path. This is a standard Linux bug, and the information at [Stackoverflow](http://stackoverflow.com/questions/4743233/is-usr-local-lib-searched-for-shared-libraries) is very helpful."
+
+"The neural network engine is selected by specifying OEM_LSTM_ONLY as the OcrEngineMode to TessBaseAPI::Init. (It will probably be made the default by release of 4.00.) From an API perspective, that is all that is required to use it. To recognize text from an image of a single text line, use SetPageSegMode(PSM_RAW_LINE). This can be used from the command-line with -psm 13
+
+The neural network engine has not yet been integrated to enable the multi- language mode that worked with Tesseract 3.04, but this will be improved in a future release. Vertical text is also not yet supported, so support for Japanese and Traditional Chinese for example are limited to horizontally rendered text."
+
+"The Tesseract 4.00 neural network subsystem is heavily compute-intensive, using the order of ten times the CPU resources of the base Tesseract, but the impact is mitigated, if your platform supports it as follows:
+
+* Open MP allows use of four cores in parallel if your machine has them.
+* Intel/AMD processors that support SSE and/or AVX benefit from SIMD parallelization of the core matrix multiplications.
+
+[UNLV Testing of Tesseract](https://github.com/tesseract-ocr/tesseract/wiki/UNLV-Testing-of-Tesseract)
+
+[OpenCL](https://github.com/tesseract-ocr/tesseract/issues/837)
