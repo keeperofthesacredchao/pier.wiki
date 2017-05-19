@@ -31,7 +31,7 @@ Tesseract 	Leptonica 	Ubuntu
 
 "Ensure that the development headers for Leptonica are installed before compiling Tesseract. Note that if building Leptonica from source, you may need to ensure that /usr/local/lib is in your library path. This is a standard Linux bug, and the information at [Stackoverflow](http://stackoverflow.com/questions/4743233/is-usr-local-lib-searched-for-shared-libraries) is very helpful."
 
-### from "tesseract -h" ( 3.05 ):
+### from "tesseract -h":
 
 Page segmentation modes:
 *  0    Orientation and script detection (OSD) only.
@@ -49,8 +49,14 @@ Page segmentation modes:
 * 12    Sparse text with OSD.
 * 13    Raw line. Treat the image as a single text line, bypassing hacks that are Tesseract-specific.
 
-OCR Engine modes:
+OCR Engine modes ( 3.05 ):
 *  0    Original Tesseract only.
 *  1    Cube only.
 *  2    Tesseract + cube.
+*  3    Default, based on what is available.
+
+OCR Engine modes ( 4.00.00alpha ):
+*  0    Original Tesseract only.
+*  1    Neural nets LSTM only.
+*  2    Tesseract + LSTM.
 *  3    Default, based on what is available.
