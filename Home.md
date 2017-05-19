@@ -68,7 +68,7 @@ The neural network engine has not yet been integrated to enable the multi- langu
 "The Tesseract 4.00 neural network subsystem is heavily compute-intensive, using the order of ten times the CPU resources of the base Tesseract, but the impact is mitigated, if your platform supports it as follows:
 
 * Open MP allows use of four cores in parallel if your machine has them.
-* Intel/AMD processors that support SSE and/or AVX benefit from SIMD parallelization of the core matrix multiplications.
+* Intel/AMD processors that support SSE and/or AVX benefit from SIMD parallelization of the core matrix multiplications."
 
 [UNLV Testing of Tesseract](https://github.com/tesseract-ocr/tesseract/wiki/UNLV-Testing-of-Tesseract)
 
