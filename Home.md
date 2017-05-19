@@ -73,3 +73,9 @@ The neural network engine has not yet been integrated to enable the multi- langu
 [UNLV Testing of Tesseract](https://github.com/tesseract-ocr/tesseract/wiki/UNLV-Testing-of-Tesseract)
 
 [OpenCL](https://github.com/tesseract-ocr/tesseract/issues/837)
+
+There are multiple options for training:
+
+* Fine tune. Starting with an existing trained language, train on your specific additional data. This may work for problems that are close to the existing training data, but different in some subtle way, like a particularly unusual font. May work with even a small amount of training data.
+* Cut off the top layer (or some arbitrary number of layers) from the network and retrain a new top layer using the new data. If fine tuning doesn't work, this is most likely the next best option. Cutting off the top layer could still work for training a completely new language or script, if you start with the most similar looking script.
+* Retrain from scratch. This is a daunting task, unless you have a very representative and sufficiently large training set for your problem. If not, you are likely to end up with an over-fitted network that does really well on the training data, but not on the actual data.
