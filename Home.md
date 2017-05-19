@@ -9,7 +9,7 @@ syntax:
 * record: record of stored pier edit session without the ".rec" extension
 * destination: destination image file without extension.
 
-the output image will be in ".png" format.
+the output image will have a ".png" extension to mark the file as an image file, but image format depends on the conversions taken place.
 
 ### running without arguments
 
