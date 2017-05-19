@@ -31,7 +31,7 @@ Tesseract 	Leptonica 	Ubuntu
 
 "Ensure that the development headers for Leptonica are installed before compiling Tesseract. Note that if building Leptonica from source, you may need to ensure that /usr/local/lib is in your library path. This is a standard Linux bug, and the information at [Stackoverflow](http://stackoverflow.com/questions/4743233/is-usr-local-lib-searched-for-shared-libraries) is very helpful."
 
-### from "tesseract -h":
+### from "tesseract -h" ( 3.05 ):
 
 Page segmentation modes:
 *  0    Orientation and script detection (OSD) only.
