@@ -35,6 +35,12 @@ Tesseract 	Leptonica 	Ubuntu
 
 The neural network engine has not yet been integrated to enable the multi- language mode that worked with Tesseract 3.04, but this will be improved in a future release. Vertical text is also not yet supported, so support for Japanese and Traditional Chinese for example are limited to horizontally rendered text."
 
+"The Tesseract 4.00 neural network subsystem is heavily compute-intensive, using the order of ten times the CPU resources of the base Tesseract, but the impact is mitigated, if your platform supports it as follows:
+
+* Open MP allows use of four cores in parallel if your machine has them.
+* Intel/AMD processors that support SSE and/or AVX benefit from SIMD parallelization of the core matrix multiplications.
+"
+
 ### from "tesseract -h":
 
 Page segmentation modes:
