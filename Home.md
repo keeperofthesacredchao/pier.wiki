@@ -40,7 +40,9 @@ The neural network engine has not yet been integrated to enable the multi- langu
 * Open MP allows use of four cores in parallel if your machine has them.
 * Intel/AMD processors that support SSE and/or AVX benefit from SIMD parallelization of the core matrix multiplications.
 
-OpenCL: https://github.com/tesseract-ocr/tesseract/issues/837
+[UNLV Testing of Tesseract](https://github.com/tesseract-ocr/tesseract/wiki/UNLV-Testing-of-Tesseract)
+
+[OpenCL](https://github.com/tesseract-ocr/tesseract/issues/837)
 
 ### from "tesseract -h":
 
