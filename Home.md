@@ -83,4 +83,4 @@ tesseract --list-langs."
 * Cut off the top layer (or some arbitrary number of layers) from the network and retrain a new top layer using the new data. If fine tuning doesn't work, this is most likely the next best option. Cutting off the top layer could still work for training a completely new language or script, if you start with the most similar looking script.
 * Retrain from scratch. This is a daunting task, unless you have a very representative and sufficiently large training set for your problem. If not, you are likely to end up with an over-fitted network that does really well on the training data, but not on the actual data."
 
-"Instead of taking a few minutes to a couple of hours to train, Tesseract 4.00 takes a few days to a couple of weeks."
+"3.0 version of box files can be converted for use with LSTM training by adding a tab character at end of each line. Mark EOL and Mark EOL Bulk functions under Edit in Box Editor tab of latest version of jTessBoxEditor - jTessBoxEditor-2.0-Beta can be used to do it automatically."
