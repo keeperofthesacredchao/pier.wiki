@@ -10,10 +10,14 @@ syntax:
 
 images are saved as ".png" if possible, but other formats despite the extension are possible. 
 
-### running without arguments
+## running without arguments
 
 running pier without arguments starts a pier edit session. shell commands have suggestions / auto complete using the cmd module.
 0.0.14 introduces doc string help with '? [ COMMAND ]'
+
+## dependencies
+
+pier depends on the pytesseract and PIL modules for python 3.x. tested on 3.6
 
 ## notes
 
