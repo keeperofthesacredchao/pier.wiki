@@ -1,19 +1,19 @@
-# pier 0.12 wiki
+# pier 0.14 wiki
 
 ## running from command line
 
 syntax:
-    pier [ source record destination ]
+    pier [ fileIn fileOut ]
 
-* source: source image file with extension and path
-* record: record of stored pier edit session without the ".rec" extension
-* destination: destination image file without extension.
+* fileIn: source image file with extension and path. existing 'fileIn.rec' from previous pier edit session is mandatory
+* fileOut: tesseract ocr result will be stored in this file
 
-the output image will have a ".png" extension to mark the file as an image file, but image format depends on the conversions taken place.
+images are saved as ".png" if possible, but other formats despite the extension are possible. 
 
 ### running without arguments
 
-running pier without arguments starts a pier edit session. shell commands have suggestions / auto complete using the cmd module. maybe there will be help texts later
+running pier without arguments starts a pier edit session. shell commands have suggestions / auto complete using the cmd module.
+0.0.14 introduces doc string help with '? [ COMMAND ]'
 
 ## notes
 
